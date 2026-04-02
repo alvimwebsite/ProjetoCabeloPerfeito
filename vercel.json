@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR" translate="no" class="notranslate">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1"
+    />
+    <meta name="google" content="notranslate" />
+    <meta http-equiv="Content-Language" content="pt-BR" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://i.pravatar.cc" crossorigin />
+    <link rel="dns-prefetch" href="https://connect.facebook.net" />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+    </noscript>
+    <style>
+      :root{--primary:283 95% 15%;--primary-foreground:0 0% 100%;--accent:46 65% 52%;--accent-foreground:283 95% 15%;--background:0 0% 100%;--foreground:283 95% 10%;--muted:283 20% 96%;--muted-foreground:283 10% 40%;--border:283 20% 90%;--radius:0.5rem;--font-sans:'Montserrat',sans-serif;--font-serif:'Playfair Display',serif}
+      *,::before,::after{box-sizing:border-box;border-width:0;border-style:solid}
+      body{margin:0;font-family:var(--font-sans);background:#fff;color:hsl(283 95% 10%);-webkit-font-smoothing:antialiased;line-height:1.5}
+      h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);font-weight:700;letter-spacing:-.025em;color:hsl(283 95% 15%)}
+      #root{min-height:100vh}
+      .min-h-screen{min-height:100vh}
+      .bg-background{background-color:#fff}
+      .text-foreground{color:hsl(283 95% 10%)}
+      .font-sans{font-family:var(--font-sans)}
+      .overflow-x-hidden{overflow-x:hidden}
+      .relative{position:relative}
+      .absolute{position:absolute}
+      .fixed{position:fixed}
+      .top-0{top:0}.left-0{left:0}.right-0{right:0}
+      .z-10{z-index:10}.z-50{z-index:50}
+      .flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}
+      .hidden{display:none}
+      .flex-col{flex-direction:column}
+      .items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}
+      .text-center{text-align:center}
+      .gap-2{gap:.5rem}.gap-4{gap:1rem}.gap-8{gap:2rem}
+      .container{width:100%;margin-left:auto;margin-right:auto;padding-left:1rem;padding-right:1rem}
+      @media(min-width:640px){.container{max-width:640px}}
+      @media(min-width:768px){.container{max-width:768px}}
+      @media(min-width:1024px){.container{max-width:1024px}}
+      @media(min-width:1280px){.container{max-width:1280px}}
+      .min-h-\[90vh\]{min-height:90vh}
+      .overflow-hidden{overflow:hidden}
+      .pt-10{padding-top:2.5rem}
+      .px-4{padding-left:1rem;padding-right:1rem}
+      .p-6{padding:1.5rem}
+      .py-2{padding-top:.5rem;padding-bottom:.5rem}
+      .py-3{padding-top:.75rem;padding-bottom:.75rem}
+      .py-5{padding-top:1.25rem;padding-bottom:1.25rem}
+      .mx-auto{margin-left:auto;margin-right:auto}
+      .mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mb-1{margin-bottom:.25rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}
+      .-mt-2{margin-top:-.5rem}
+      .max-w-md{max-width:28rem}.max-w-xl{max-width:36rem}
+      .w-full{width:100%}
+      .text-4xl{font-size:2.25rem;line-height:2.5rem}
+      .text-2xl{font-size:1.5rem;line-height:2rem}
+      .text-base{font-size:1rem;line-height:1.5rem}
+      .text-sm{font-size:.875rem;line-height:1.25rem}
+      .text-xs{font-size:.75rem;line-height:1rem}
+      .font-bold{font-weight:700}
+      .font-semibold{font-weight:600}
+      .font-medium{font-weight:500}
+      .font-serif{font-family:var(--font-serif)}
+      .leading-tight{line-height:1.25}
+      .leading-relaxed{line-height:1.625}
+      .italic{font-style:italic}
+      .tracking-tighter{letter-spacing:-.05em}
+      .text-primary{color:hsl(283 95% 15%)}
+      .text-muted-foreground{color:hsl(283 10% 40%)}
+      .text-white{color:#fff}
+      .rounded-full{border-radius:9999px}
+      .rounded-2xl{border-radius:1rem}
+      .rounded-3xl{border-radius:1.5rem}
+      .rounded-lg{border-radius:.5rem}
+      .border{border-width:1px;border-style:solid;border-color:hsl(283 20% 90%)}
+      .shadow-2xl{box-shadow:0 25px 50px -12px rgba(0,0,0,.25)}
+      .border-white{border-color:#fff}
+      .border-4{border-width:4px}
+      .space-y-1\.5>:not([hidden])~:not([hidden]){margin-top:.375rem}
+      .space-y-4>:not([hidden])~:not([hidden]){margin-top:1rem}
+      .order-1{order:1}.order-2{order:2}.order-3{order:3}.order-4{order:4}.order-5{order:5}
+      .bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-from),var(--tw-gradient-to))}
+      .from-\[\#fdfbf7\]{--tw-gradient-from:#fdfbf7;--tw-gradient-to:#f4eefc}
+      .to-\[\#f4eefc\]{--tw-gradient-to:#f4eefc}
+      .bg-primary\/5{background-color:hsl(283 95% 15%/.05)}
+      .border-primary\/10{border-color:hsl(283 95% 15%/.1)}
+      .bg-accent\/20{background-color:hsl(46 65% 52%/.2)}
+      .border-accent\/30{border-color:hsl(46 65% 52%/.3)}
+      .text-gold-gradient{background:linear-gradient(135deg,#D4AF37 0%,#F5D76E 50%,#D4AF37 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+      .bg-transparent{background-color:transparent}
+      .bg-gold-shine{background:linear-gradient(45deg,#D4AF37,#F5D76E,#D4AF37);background-size:200% 200%;animation:shine 3s infinite linear}
+      .bg-accent{background-color:hsl(46 65% 52%)}
+      .bg-primary{background-color:hsl(283 95% 15%)}
+      .shadow-lg{box-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1)}
+      .transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}
+      .duration-300{transition-duration:.3s}
+      .flex-shrink-0{flex-shrink:0}
+      .object-cover{-o-object-fit:cover;object-fit:cover}
+      .h-auto{height:auto}
+      .w-4{width:1rem}.h-4{height:1rem}.w-5{width:1.25rem}.h-5{height:1.25rem}.w-6{width:1.5rem}.h-6{height:1.5rem}
+      .h-12{height:3rem}.h-14{height:3.5rem}
+      .px-6{padding-left:1.5rem;padding-right:1.5rem}
+      .px-8{padding-left:2rem;padding-right:2rem}
+      .text-lg{font-size:1.125rem;line-height:1.75rem}
+      @media(min-width:768px){.md\:hidden{display:none}.md\:text-5xl{font-size:3rem;line-height:1}.md\:mt-14{margin-top:3.5rem}.md\:flex{display:flex}}
+      @media(min-width:1024px){.lg\:hidden{display:none}.lg\:block{display:block}.lg\:flex{display:flex}.lg\:inline-flex{display:inline-flex}.lg\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.lg\:text-7xl{font-size:4.5rem;line-height:1}.lg\:text-left{text-align:left}.lg\:items-start{align-items:flex-start}.lg\:pt-20{padding-top:5rem}.lg\:gap-10{gap:2.5rem}.lg\:space-y-8>:not([hidden])~:not([hidden]){margin-top:2rem}.lg\:order-1{order:1}.lg\:order-2{order:2}.lg\:order-none{order:0}.lg\:mx-0{margin-left:0;margin-right:0}.lg\:mt-0{margin-top:0}.lg\:justify-start{justify-content:flex-start}.lg\:ml-\[60px\]{margin-left:60px}}
+      @keyframes heroFadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+      .hero-fade-in{animation:heroFadeIn .6s ease-out both}
+      @keyframes shine{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+      .blur-\[100px\]{filter:blur(100px)}
+      .rounded-full{border-radius:9999px}
+      .translate-x-1\/2{transform:translateX(50%)}.translate-y-1\/2{transform:translateY(50%)}
+      .-translate-y-1\/2{transform:translateY(-50%)}.-translate-x-1\/2{transform:translateX(-50%)}
+      .bg-accent\/10{background-color:hsl(46 65% 52%/.1)}
+      .bg-primary\/5{background-color:hsl(283 95% 15%/.05)}
+      .text-primary\/80{color:hsl(283 95% 15%/.8)}
+      .bg-white\/90{background-color:rgba(255,255,255,.9)}
+      .backdrop-blur-md{backdrop-filter:blur(12px)}
+      .shadow-md{box-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1)}
+      .flex-wrap{flex-wrap:wrap}.flex-1{flex:1 1 0%}
+      .gap-1{gap:.25rem}
+      .border-2{border-width:2px}
+      .mt-10{margin-top:2.5rem}
+      .flex-shrink-0{flex-shrink:0}
+      @media(max-width:768px){.badges-shift-mobile{transform:translateY(25px)}.headline-shift-mobile{transform:translateY(-100px);margin-bottom:-100px}}
+      html{scroll-behavior:smooth}
+    </style>
+    <script type="module" crossorigin src="/assets/index-D5hwLfQF.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-DcDyRnIS.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-libs-ncrqPPJU.js">
+    <link rel="preload" as="style" crossorigin href="/assets/index-Dom9v2Ku.css"><link rel="stylesheet" crossorigin href="/assets/index-Dom9v2Ku.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" crossorigin href="/assets/index-Dom9v2Ku.css"></noscript>
+  <link rel="preload" as="image" type="image/webp" href="/assets/karsell_3_1771244595839-CIvCFkdw.webp" media="(min-width: 769px)">
+    <link rel="preload" as="image" type="image/webp" href="/assets/karsell_3_mobile-C1lRaNXV.webp" media="(max-width: 768px)">
+  </head>
+  <body class="notranslate">
+    <div id="root"></div>
+    <script>
+      'requestIdleCallback' in window
+        ? requestIdleCallback(loadFbPixel)
+        : setTimeout(loadFbPixel, 3000);
+      function loadFbPixel() {
+        !(function (f, b, e, v, n, t, s) {
+          if (f.fbq) return;
+          n = f.fbq = function () {
+            n.callMethod
+              ? n.callMethod.apply(n, arguments)
+              : n.queue.push(arguments);
+          };
+          if (!f._fbq) f._fbq = n;
+          n.push = n;
+          n.loaded = !0;
+          n.version = "2.0";
+          n.queue = [];
+          t = b.createElement(e);
+          t.async = !0;
+          t.src = v;
+          s = b.getElementsByTagName(e)[0];
+          s.parentNode.insertBefore(t, s);
+        })(
+          window,
+          document,
+          "script",
+          "https://connect.facebook.net/en_US/fbevents.js",
+        );
+        fbq("init", "1194293379443590");
+        fbq("track", "PageView");
+      }
+    </script>
+    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1194293379443590&ev=PageView&noscript=1" /></noscript>
+  </body>
+</html>
